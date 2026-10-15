@@ -2,7 +2,7 @@
 
 [返回首頁](https://github.com/easonlin2013927/score-board/wiki/Home) · [資料與備份](https://github.com/easonlin2013927/score-board/wiki/Data-and-Backup)
 
-Scoreboard 是可離線開啟的網站。安裝是可選的；直接開啟[線上版本](https://score-board-4gz.pages.dev/)也能使用記分功能。
+Scoreboard 是可離線開啟的網站。安裝是可選的；直接開啟[線上版本](https://easonlin2013927.github.io/score-board/)也能使用記分功能。
 
 ## 第一次準備
 

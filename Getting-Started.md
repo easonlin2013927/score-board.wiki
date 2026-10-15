@@ -1,12 +1,12 @@
 # 快速開始
 
-[返回首頁](https://github.com/easonlin2013927/score-board/wiki/Home) · [開啟記分板](https://score-board-4gz.pages.dev/)
+[返回首頁](https://github.com/easonlin2013927/score-board/wiki/Home) · [開啟記分板](https://easonlin2013927.github.io/score-board/)
 
 Scoreboard 不需要註冊。用瀏覽器開啟網站，就能在目前裝置建立活動記分板。
 
 ## 第一次記分
 
-1. 到 [線上記分板](https://score-board-4gz.pages.dev/)。網站第一次開啟時沒有預設組別。
+1. 到 [線上記分板](https://easonlin2013927.github.io/score-board/)。網站第一次開啟時沒有預設組別。
 2. 按標題旁的鉛筆，將「活動記分板」改成活動名稱。
 3. 按「新增組別」。系統會直接建立「新的組別」，不會先詢問名稱；再按組別卡片上的鉛筆改名。重複此步驟加入其他組別。
 4. 按卡片上的加分或扣分按鈕計分。也可以點擊目前分數，直接輸入整數。

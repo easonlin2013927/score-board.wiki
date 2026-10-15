@@ -26,4 +26,4 @@ Scoreboard 不要求帳號，也沒有跨裝置資料庫。記分板資料儲存
 
 「全部歸零」只重設目前記分板的分數；「清除所有本機記分板資料」會移除這台裝置上此網站的所有記分板。刪除前請先逐一匯出 JSON。
 
-更多資料處理資訊請閱讀網站的[隱私說明](https://score-board-4gz.pages.dev/legal.html#privacy)。
+更多資料處理資訊請閱讀網站的[隱私說明](https://easonlin2013927.github.io/score-board/legal.html#privacy)。

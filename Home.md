@@ -4,7 +4,7 @@
 
 > 一個以深色與綠色為主題的活動記分板。建立多個記分板、管理組別、追蹤回合與計時，並將結果匯出留存。
 
-[🟢 立即使用記分板](https://score-board-4gz.pages.dev/) · [📦 查看原始碼](https://github.com/easonlin2013927/score-board) · [💬 回報問題](https://github.com/easonlin2013927/score-board/issues/new/choose)
+[🟢 立即使用記分板](https://easonlin2013927.github.io/score-board/) · [📦 查看原始碼](https://github.com/easonlin2013927/score-board) · [💬 回報問題](https://github.com/easonlin2013927/score-board/issues/new/choose)
 
 ## 文件導覽
 

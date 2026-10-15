@@ -10,6 +10,6 @@
 
 ### 其他連結
 
-- [立即使用](https://score-board-4gz.pages.dev/)
+- [立即使用](https://easonlin2013927.github.io/score-board/)
 - [GitHub 原始碼](https://github.com/easonlin2013927/score-board)
 - [回報問題或提出建議](https://github.com/easonlin2013927/score-board/issues/new/choose)

@@ -1,6 +1,6 @@
 # 常見問題
 
-[返回首頁](https://github.com/easonlin2013927/score-board/wiki/Home) · [開啟記分板](https://score-board-4gz.pages.dev/)
+[返回首頁](https://github.com/easonlin2013927/score-board/wiki/Home) · [開啟記分板](https://easonlin2013927.github.io/score-board/)
 
 ### 第一次開啟為什麼沒有組別？
 
