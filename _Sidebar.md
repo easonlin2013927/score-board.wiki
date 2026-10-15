@@ -12,3 +12,4 @@
 
 - [立即使用](https://score-board-4gz.pages.dev/)
 - [GitHub 原始碼](https://github.com/easonlin2013927/score-board)
+- [回報問題或提出建議](https://github.com/easonlin2013927/score-board/issues/new/choose)
